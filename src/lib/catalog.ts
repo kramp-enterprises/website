@@ -45,7 +45,7 @@ export const PRODUCTS: Product[] = [
     name: "Yarbo Lawn Mower Pro",
     category: "yarbo",
     kind: "buy",
-    priceCents: 160000,
+    priceCents: 170000,
     priceNote: "Requires Yarbo Core · sale, was $2,000",
     blurb:
       "Heavy-duty mowing module for large rural yards — the kind of lawn a riding mower used to own.",
@@ -69,7 +69,7 @@ export const PRODUCTS: Product[] = [
     name: "Yarbo Snow Blower Module Gen 2",
     category: "yarbo",
     kind: "buy",
-    priceCents: 180000,
+    priceCents: 190000,
     priceNote: "Requires Yarbo Core · 24 in · sale, was $2,200",
     blurb:
       "Two-stage snow module for South Dakota driveways, shop lots, and farm lanes.",
@@ -113,7 +113,7 @@ export const PRODUCTS: Product[] = [
     name: "Core + Lawn Mower Pro",
     category: "yarbo",
     kind: "buy",
-    priceCents: 489900,
+    priceCents: 509900,
     priceNote: "Yarbo sale, was $5,999 · local delivery and mapping",
     blurb:
       "The mowing package: Yarbo Core and Lawn Mower Pro. Same machine you add snow and blower to later.",
