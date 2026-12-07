@@ -40,7 +40,7 @@ function YarboPage() {
       <PageHero
         kicker="Authorized dealer"
         title="Yarbo for South Dakota yards — not a gadget in a box."
-        lede="One tracked Core. Swap mower, snow, and blower modules. We sell it, map your place, and stay on the machine after the first winter."
+        lede="Y40 or the faster Y40P. Swap mower, snow, blower, and trimmer modules. We sell it, map your place, and stay on the machine after the first winter."
         image="/images/yarbo/mower-acres.jpg"
         video="/videos/yarbo-mow.mp4"
         position="center"
@@ -70,6 +70,7 @@ function YarboPage() {
         <ul className="space-y-3 text-sm">
           {[
             "Local delivery, mapping, and walkthrough",
+            "Y40 stays. Y40P is the faster performance core",
             "Core + Mower Pro + Snow is the acreage kit we actually sell",
             "Winter service on snow modules and tracks",
             "Fits the same farms we already stand bins on",
