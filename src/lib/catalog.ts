@@ -19,7 +19,7 @@ export type Product = {
 export const PRODUCTS: Product[] = [
   {
     slug: "yarbo-core",
-    name: "Yarbo Core",
+    name: "Yarbo Y40 Core",
     category: "yarbo",
     kind: "buy",
     priceCents: 399900,
@@ -110,7 +110,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: "yarbo-core-mower-pro",
-    name: "Core + Lawn Mower Pro",
+    name: "Y40 Core + Lawn Mower Pro",
     category: "yarbo",
     kind: "buy",
     priceCents: 509900,
@@ -134,7 +134,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: "yarbo-acreage-kit",
-    name: "Acreage Kit — Core + Mower Pro + Snow",
+    name: "Y40 Acreage Kit — Core + Mower Pro + Snow",
     category: "yarbo",
     kind: "buy",
     priceCents: 649900,
@@ -154,6 +154,95 @@ export const PRODUCTS: Product[] = [
       "/images/yarbo/snow-throw.jpg",
     ],
     badge: "Best for SD",
+  },
+  {
+    slug: "yarbo-y40p-core",
+    name: "Yarbo Y40P Core",
+    category: "yarbo",
+    kind: "buy",
+    priceCents: 559900,
+    priceNote: "Performance core · dealer setup available in South Dakota",
+    blurb:
+      "The faster Yarbo core. Same modules as the Y40, with more slope and more speed.",
+    details: [
+      "Slopes up to 70 percent",
+      "Nearly twice the travel speed of the Y40",
+      "Runs every Y Series module, including the trimmer",
+      "Local install, mapping, and winter service from Brentford",
+    ],
+    image: "/images/yarbo/y40p-core.jpg",
+    badge: "New",
+  },
+  {
+    slug: "yarbo-trimmer",
+    name: "Yarbo Trimmer",
+    category: "yarbo",
+    kind: "buy",
+    priceCents: 110000,
+    priceNote: "Requires Yarbo Core · includes back brace · sale, was $1,300",
+    blurb:
+      "Edge and fence-line trimmer that tows behind the Core. The back brace is included so it actually hooks up.",
+    details: [
+      "Trimmer, back brace, and tow hitch",
+      "Fits Y40 and Y40P",
+      "For fence lines, bins, and shop yards",
+    ],
+    image: "/images/yarbo/trimmer.jpg",
+    badge: "New",
+  },
+  {
+    slug: "yarbo-y40p-mower",
+    name: "Y40P + Lawn Mower Pro",
+    category: "yarbo",
+    kind: "buy",
+    priceCents: 649900,
+    priceNote: "Yarbo sale, was $7,599 · local delivery and mapping",
+    blurb:
+      "Performance core with the Lawn Mower Pro. The one for bigger, rougher yards.",
+    details: [
+      "Y40P Core + Lawn Mower Pro",
+      "Slopes up to 70 percent",
+      "On-farm mapping and walkthrough",
+      "Add snow, blower, or trimmer later",
+    ],
+    image: "/images/yarbo/y40p-mower.jpg",
+    badge: "New",
+  },
+  {
+    slug: "yarbo-y40p-snow",
+    name: "Y40P + Snow Blower Gen 2",
+    category: "yarbo",
+    kind: "buy",
+    priceCents: 659900,
+    priceNote: "Yarbo sale, was $7,799 · local delivery and mapping",
+    blurb:
+      "Performance core with the 24-inch snow blower. Built for a South Dakota driveway.",
+    details: [
+      "Y40P Core + Snow Blower Gen 2",
+      "24-inch clearing width",
+      "On-farm mapping and walkthrough",
+      "Add the mower in the spring",
+    ],
+    image: "/images/yarbo/y40p-snow.jpg",
+    badge: "New",
+  },
+  {
+    slug: "yarbo-y40p-acreage",
+    name: "Y40P Acreage Kit — Mower Pro + Snow",
+    category: "yarbo",
+    kind: "buy",
+    priceCents: 779900,
+    priceNote: "Yarbo sale, was $9,799 · local delivery and mapping",
+    blurb:
+      "The performance acreage kit: Y40P Core, summer mowing, and winter snow. We set it up on your place.",
+    details: [
+      "Y40P Core + Lawn Mower Pro + Snow Blower Gen 2",
+      "Docking station and data center",
+      "On-farm mapping and walkthrough",
+      "Call for out-of-area freight",
+    ],
+    image: "/images/yarbo/y40p-acreage.jpg",
+    badge: "New",
   },
   {
     slug: "farm-name-sign",
