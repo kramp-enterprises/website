@@ -56,6 +56,47 @@ const PRODUCTS = [
         ? `Yarbo sale, was ${was} · local delivery and mapping`
         : "Local delivery and mapping",
   },
+
+  {
+    slug: "yarbo-y40p-core",
+    handle: "yarbo-y40p-core",
+    note: (sale, was) =>
+      sale
+        ? `Performance core · dealer setup available in South Dakota · sale, was ${was}`
+        : "Performance core · dealer setup available in South Dakota",
+  },
+  {
+    slug: "yarbo-trimmer",
+    handle: "trimmer-back-brace-mount",
+    note: (sale, was) =>
+      sale
+        ? `Requires Yarbo Core · includes back brace · sale, was ${was}`
+        : "Requires Yarbo Core · includes back brace",
+  },
+  {
+    slug: "yarbo-y40p-mower",
+    handle: "yarbo-y40p-core-with-lawn-mower-pro-module",
+    note: (sale, was) =>
+      sale
+        ? `Yarbo sale, was ${was} · local delivery and mapping`
+        : "Local delivery and mapping",
+  },
+  {
+    slug: "yarbo-y40p-snow",
+    handle: "yarbo-y40p-core-with-snow-blower-module",
+    note: (sale, was) =>
+      sale
+        ? `Yarbo sale, was ${was} · local delivery and mapping`
+        : "Local delivery and mapping",
+  },
+  {
+    slug: "yarbo-y40p-acreage",
+    handle: "yarbo-y40p-core-with-snow-blower-gen-2-and-lawn-mower-pro-modules",
+    note: (sale, was) =>
+      sale
+        ? `Yarbo sale, was ${was} · local delivery and mapping`
+        : "Local delivery and mapping",
+  },
 ];
 
 function money(cents) {
