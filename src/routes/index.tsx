@@ -67,7 +67,7 @@ function Home() {
           video="/videos/yarbo-mow.mp4"
           kicker="Dealer"
           title="Yarbo yard robots"
-          copy="One Core. Mow in July, blow snow in January. Mapped and serviced locally — not a box on a porch."
+          copy="Y40 and the new Y40P. Mow, blow snow, and trim. Mapped and serviced locally — not a box on a porch."
         />
         <Door
           to="/fabrication"
