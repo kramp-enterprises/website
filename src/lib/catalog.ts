@@ -45,8 +45,8 @@ export const PRODUCTS: Product[] = [
     name: "Yarbo Lawn Mower Pro",
     category: "yarbo",
     kind: "buy",
-    priceCents: 170000,
-    priceNote: "Requires Yarbo Core · sale, was $2,000",
+    priceCents: 200000,
+    priceNote: "Requires Yarbo Core",
     blurb:
       "Heavy-duty mowing module for large rural yards — the kind of lawn a riding mower used to own.",
     details: [
@@ -69,8 +69,8 @@ export const PRODUCTS: Product[] = [
     name: "Yarbo Snow Blower Module Gen 2",
     category: "yarbo",
     kind: "buy",
-    priceCents: 190000,
-    priceNote: "Requires Yarbo Core · 24 in · sale, was $2,200",
+    priceCents: 220000,
+    priceNote: "Requires Yarbo Core · 24 in",
     blurb:
       "Two-stage snow module for South Dakota driveways, shop lots, and farm lanes.",
     details: [
@@ -92,8 +92,8 @@ export const PRODUCTS: Product[] = [
     name: "Yarbo Blower Module",
     category: "yarbo",
     kind: "buy",
-    priceCents: 90000,
-    priceNote: "Requires Yarbo Core · sale, was $1,100",
+    priceCents: 110000,
+    priceNote: "Requires Yarbo Core",
     blurb:
       "Leaf and debris blower module for fall cleanup around shops, bins, and house yards.",
     details: [
@@ -113,8 +113,8 @@ export const PRODUCTS: Product[] = [
     name: "Y40 Core + Lawn Mower Pro",
     category: "yarbo",
     kind: "buy",
-    priceCents: 509900,
-    priceNote: "Yarbo sale, was $5,999 · local delivery and mapping",
+    priceCents: 599900,
+    priceNote: "Local delivery and mapping",
     blurb:
       "The mowing package: Yarbo Core and Lawn Mower Pro. Same machine you add snow and blower to later.",
     details: [
@@ -137,8 +137,8 @@ export const PRODUCTS: Product[] = [
     name: "Y40 Acreage Kit — Core + Mower Pro + Snow",
     category: "yarbo",
     kind: "buy",
-    priceCents: 649900,
-    priceNote: "Yarbo sale, was $8,199 · local delivery and mapping",
+    priceCents: 819900,
+    priceNote: "Local delivery and mapping",
     blurb:
       "The South Dakota package: one Core, summer mowing, and winter snow. We set it up on your place.",
     details: [
@@ -178,8 +178,8 @@ export const PRODUCTS: Product[] = [
     name: "Yarbo Trimmer",
     category: "yarbo",
     kind: "buy",
-    priceCents: 110000,
-    priceNote: "Requires Yarbo Core · includes back brace · sale, was $1,300",
+    priceCents: 130000,
+    priceNote: "Requires Yarbo Core · includes back brace",
     blurb:
       "Edge and fence-line trimmer that tows behind the Core. The back brace is included so it actually hooks up.",
     details: [
@@ -195,8 +195,8 @@ export const PRODUCTS: Product[] = [
     name: "Y40P + Lawn Mower Pro",
     category: "yarbo",
     kind: "buy",
-    priceCents: 649900,
-    priceNote: "Yarbo sale, was $7,599 · local delivery and mapping",
+    priceCents: 759900,
+    priceNote: "Local delivery and mapping",
     blurb:
       "Performance core with the Lawn Mower Pro. The one for bigger, rougher yards.",
     details: [
@@ -213,8 +213,8 @@ export const PRODUCTS: Product[] = [
     name: "Y40P + Snow Blower Gen 2",
     category: "yarbo",
     kind: "buy",
-    priceCents: 659900,
-    priceNote: "Yarbo sale, was $7,799 · local delivery and mapping",
+    priceCents: 779900,
+    priceNote: "Local delivery and mapping",
     blurb:
       "Performance core with the 24-inch snow blower. Built for a South Dakota driveway.",
     details: [
@@ -231,8 +231,8 @@ export const PRODUCTS: Product[] = [
     name: "Y40P Acreage Kit — Mower Pro + Snow",
     category: "yarbo",
     kind: "buy",
-    priceCents: 779900,
-    priceNote: "Yarbo sale, was $9,799 · local delivery and mapping",
+    priceCents: 979900,
+    priceNote: "Local delivery and mapping",
     blurb:
       "The performance acreage kit: Y40P Core, summer mowing, and winter snow. We set it up on your place.",
     details: [
