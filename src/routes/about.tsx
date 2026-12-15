@@ -1,8 +1,19 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { ADDRESS, CITY, HOURS, PHONE } from "@/lib/catalog";
+import { pageHead } from "@/lib/seo";
 
-export const Route = createFileRoute("/about")({ component: AboutPage });
+export const Route = createFileRoute("/about")({
+  component: AboutPage,
+  head: () =>
+    pageHead({
+      title: "About Kramp Enterprises | Family Owned Since 1985",
+      description:
+        "Family owned and operated since 1985 at 303 East 6th Street, Brentford, South Dakota. GSI grain bins, Yarbo, and custom steel. Call (605) 887-3456.",
+      path: "/about",
+      image: "/images/shop.jpg",
+    }),
+});
 
 function AboutPage() {
   return (
