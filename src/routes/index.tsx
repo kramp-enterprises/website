@@ -4,8 +4,19 @@ import { ProductCard } from "@/components/product-card";
 import { Button } from "@/components/ui/button";
 import { PRODUCTS } from "@/lib/catalog";
 import { cn } from "@/lib/utils";
+import { pageHead } from "@/lib/seo";
 
-export const Route = createFileRoute("/")({ component: Home });
+export const Route = createFileRoute("/")({
+  component: Home,
+  head: () =>
+    pageHead({
+      title: "Kramp Enterprises | GSI Grain Bins, Yarbo & Steel — Brentford, SD",
+      description:
+        "Family owned since 1985. GSI grain systems, Yarbo robotic mowers, and CNC plasma signs from 303 East 6th Street, Brentford, South Dakota. Call (605) 887-3456.",
+      path: "/",
+      image: "/images/logo-full.png",
+    }),
+});
 
 function Home() {
   const featured = PRODUCTS.filter((p) =>
