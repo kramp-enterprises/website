@@ -3,9 +3,18 @@ import { PageHero } from "@/components/page-hero";
 import { ProductCard } from "@/components/product-card";
 import { Button } from "@/components/ui/button";
 import { PRODUCTS } from "@/lib/catalog";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/fabrication")({
   component: FabPage,
+  head: () =>
+    pageHead({
+      title: "Custom Steel Signs & Fabrication in South Dakota",
+      description:
+        "CNC plasma farm signs, family plaques, fire boxes, and rolling tables cut at 303 East 6th Street, Brentford. Call (605) 887-3456.",
+      path: "/fabrication",
+      image: "/images/plasma-cut.jpg",
+    }),
 });
 
 function FabPage() {
