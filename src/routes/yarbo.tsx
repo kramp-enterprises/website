@@ -3,8 +3,19 @@ import { PageHero } from "@/components/page-hero";
 import { ProductCard } from "@/components/product-card";
 import { Button } from "@/components/ui/button";
 import { PRODUCTS } from "@/lib/catalog";
+import { pageHead } from "@/lib/seo";
 
-export const Route = createFileRoute("/yarbo")({ component: YarboPage });
+export const Route = createFileRoute("/yarbo")({
+  component: YarboPage,
+  head: () =>
+    pageHead({
+      title: "Yarbo Dealer in South Dakota | Y40 and Y40P",
+      description:
+        "Authorized Yarbo dealer in Brentford, South Dakota. Y40 and Y40P cores, mower, snow, blower, and trimmer. Mapped and serviced from the shop. Call (605) 887-3456.",
+      path: "/yarbo",
+      image: "/images/yarbo/mower-acres.jpg",
+    }),
+});
 
 const LINEUP = [
   {
