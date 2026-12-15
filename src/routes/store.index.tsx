@@ -3,6 +3,7 @@ import { ProductCard } from "@/components/product-card";
 import { PRODUCTS, type ProductCategory } from "@/lib/catalog";
 import { cn } from "@/lib/utils";
 import { Route as StoreRoute } from "./store";
+import { pageHead } from "@/lib/seo";
 
 type Cat = "all" | ProductCategory;
 
@@ -16,6 +17,14 @@ const FILTERS: { id: Cat; label: string }[] = [
 
 export const Route = createFileRoute("/store/")({
   component: StorePage,
+  head: () =>
+    pageHead({
+      title: "Store | Yarbo, Steel Signs, and Grain Systems",
+      description:
+        "Yarbo robots, plasma-cut signs, and steel from the Brentford shop. The online store is not taking card payments yet — request a quote.",
+      path: "/store",
+      image: "/images/logo-full.png",
+    }),
 });
 
 function StorePage() {
