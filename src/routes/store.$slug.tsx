@@ -6,6 +6,7 @@ import { Textarea } from "@/components/ui/input";
 import { useCart } from "@/lib/cart";
 import { productBySlug, isCutoutSrc } from "@/lib/catalog";
 import { cn, money } from "@/lib/utils";
+import { pageHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/store/$slug")({
   loader: ({ params }) => {
@@ -13,6 +14,13 @@ export const Route = createFileRoute("/store/$slug")({
     if (!product) throw notFound();
     return product;
   },
+  head: ({ loaderData }) =>
+    pageHead({
+      title: loaderData.name,
+      description: loaderData.blurb,
+      path: `/store/${loaderData.slug}`,
+      image: loaderData.image,
+    }),
   component: ProductPage,
 });
 
