@@ -2,8 +2,19 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { GALLERY, GALLERY_FILTERS, type GalleryTag } from "@/lib/gallery";
 import { cn } from "@/lib/utils";
+import { pageHead } from "@/lib/seo";
 
-export const Route = createFileRoute("/gallery")({ component: GalleryPage });
+export const Route = createFileRoute("/gallery")({
+  component: GalleryPage,
+  head: () =>
+    pageHead({
+      title: "Project Gallery | Grain Bins, Signs, and Steel",
+      description:
+        "Photos of GSI grain sites, plasma-cut signs, and shop steel from Kramp Enterprises in Brentford, South Dakota.",
+      path: "/gallery",
+      image: "/images/bins/harvest.jpg",
+    }),
+});
 
 function GalleryPage() {
   const [tag, setTag] = useState<"all" | GalleryTag>("all");
