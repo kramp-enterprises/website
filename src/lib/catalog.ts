@@ -113,7 +113,7 @@ export const PRODUCTS: Product[] = [
     name: "Y40 Core + Lawn Mower Pro",
     category: "yarbo",
     kind: "buy",
-    priceCents: 519900,
+    priceCents: 479900,
     priceNote: "Yarbo sale, was $5,999 · local delivery and mapping",
     blurb:
       "The mowing package: Yarbo Core and Lawn Mower Pro. Same machine you add snow and blower to later.",
@@ -137,7 +137,7 @@ export const PRODUCTS: Product[] = [
     name: "Y40 Acreage Kit — Core + Mower Pro + Snow",
     category: "yarbo",
     kind: "buy",
-    priceCents: 699900,
+    priceCents: 616900,
     priceNote: "Yarbo sale, was $8,199 · local delivery and mapping",
     blurb:
       "The South Dakota package: one Core, summer mowing, and winter snow. We set it up on your place.",
