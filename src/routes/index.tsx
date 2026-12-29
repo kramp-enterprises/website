@@ -25,16 +25,6 @@ function Home() {
 
   return (
     <main>
-      <section className="bg-white">
-        <a href="/contact" className="mx-auto block max-w-6xl">
-          <img
-            src="/images/christmas-trees.jpg"
-            alt="Handcrafted metal Christmas trees, $50 each. 14-gauge steel, 12.5 inches tall. Custom letter monogram plus $5. Made by Kramp Enterprises in Brentford."
-            className="h-auto w-full"
-          />
-        </a>
-      </section>
-
       <section className="bg-cream">
         <div className="mx-auto flex max-w-6xl flex-col items-center px-4 py-14 text-center sm:py-20">
           <img
